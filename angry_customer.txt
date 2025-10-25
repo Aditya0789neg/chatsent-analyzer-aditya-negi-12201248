@@ -1,0 +1,6 @@
+Customer: This is the third time I’ve complained about the same issue!
+Support: We’re sorry for the inconvenience caused, sir. Could you please explain the problem again?
+Customer: I already did last week! Nobody replied to my email either.
+Support: I apologize for the delay. Let me look into your ticket immediately.
+Customer: This service is unacceptable. I’m very disappointed!
+Support: I completely understand your frustration and we’ll make sure to resolve it today.

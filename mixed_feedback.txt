@@ -1,0 +1,7 @@
+Customer: The shoes look great but the size is slightly smaller than expected.
+Support: Sorry to hear that. Would you like to exchange them for a larger size?
+Customer: Yes, but I don’t want to wait too long for the replacement.
+Support: We can prioritize your order. It should reach you within three days.
+Customer: That sounds good. Thanks for helping quickly.
+Support: You’re welcome! We’ll send you an update once the shipment is dispatched.
+
